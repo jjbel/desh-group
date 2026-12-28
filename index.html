@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DESH Group, IIT Bombay | Prof. Veeresh Deshpande</title>
+<meta name="description" content="Devices and System Hetero-integration (DESH) group at IIT Bombay, led by Prof. Veeresh Deshpande: ferroelectric and resistive memory, oxide transistors, 3D integration, packaging and 2 nm circuit design.">
+<meta property="og:title" content="DESH Group, IIT Bombay">
+<meta property="og:description" content="Memory devices, oxide transistors, packaging and circuits for 3D hetero-integrated chips.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#research">Skip to research</a>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="#top">DESH</a>
+  <nav aria-label="Main"><a href="#research">Research</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap first">
+  <div class="intro">
+    <h1>Devices and System Hetero-integration Group</h1>
+    <p>Prof. Veeresh Deshpande, Electrical Engineering, IIT Bombay. We build memory and logic devices that stack on top of silicon CMOS, and design the circuits that use them.</p>
+  </div>
+  <div class="tiles">
+
+    <figure class="tile">
+      <a class="pic" href="assets/fig/ito-fet.webp"><img src="assets/fig/ito-fet.webp" width="1100" height="450" alt="Optical micrograph of an indium tin oxide transistor with gold-coloured gate, source and drain pads, and a close-up of its channel"></a>
+      <figcaption><span class="key"><b>9.58 pJ per spike</b> from a simulated neuron that stacks oxide transistors on silicon, with no capacitor</span>
+      <span class="cite">H. Gangu et al., “3D Monolithic Integrated Indium Tin Oxide-Silicon Hybrid Leaky Integrate and Fire Neuron,” IEEE ISCAS 2026. <a href="https://doi.org/10.1109/iscas66217.2026.11562856">DOI</a>. Photo: an ITO transistor made by the group at IITBNF, not a figure from the paper.</span></figcaption>
+    </figure>
+
+    <figure class="tile">
+      <a class="pic" href="assets/fig/ftj-on-current.webp"><img src="assets/fig/ftj-on-current.webp" width="1100" height="654" alt="Graph of ON current against voltage for four wake-up schemes. Scheme IV reaches about 2.2 nanoamps at minus 2 volts, against about 0.5 for the standard Scheme I"></a>
+      <figcaption><span class="key"><b>+372% ON current</b> in ferroelectric tunnel junctions, from a better wake-up pulse (Scheme IV)</span>
+      <span class="cite">N. Raut, M. H. Ali, H. Gangu, V. Deshpande, “Improved Conductance Window in Bilayer FTJs Using Asymmetric Multipulse Wake-Up,” IEEE J. Electron Devices Soc., 2026. <a href="https://doi.org/10.1109/jeds.2026.3726994">DOI</a>. Fig. 6(b), CC BY 4.0.</span></figcaption>
+    </figure>
+
+    <figure class="tile">
+      <a class="pic" href="assets/fig/gaa-layout.webp"><img src="assets/fig/gaa-layout.webp" width="1100" height="728" alt="3D model of a gate-all-around transistor cell beside its coloured layout"></a>
+      <figcaption><span class="key"><b>5417 TOPS/W</b> for bitwise compute-in-memory in 2 nm gate-all-around CMOS (post-layout simulation)</span>
+      <span class="cite">S. Shubham et al., “MiSS-CiM: Mixed-Signal SRAM based Compute-in-Memory Systolic Accelerator for Efficient DNN Inference in 2 nm GAA CMOS,” IEEE AICAS 2026. <a href="https://doi.org/10.1109/aicas69579.2026.11762030">DOI</a>. Image: the group’s GAA cell design, not a figure from the paper.</span></figcaption>
+    </figure>
+
+    <figure class="tile">
+      <a class="pic" href="assets/fig/gaa-memristor.webp"><img src="assets/fig/gaa-memristor.webp" width="1100" height="350" alt="Drawing of a graphene memristor array stacked above 2 nm gate-all-around transistors, with close-ups of one memristor and one transistor"></a>
+      <figcaption><span class="key"><b>49× better energy efficiency</b> for language-model inference, projected for graphene memristors on 2 nm CMOS</span>
+      <span class="cite">X. Zhuang et al., with Duke University, “A Floating-Point In-Memory GeMM/GeMV Macro Enabled by DTCO of Graphene Interfacial Memristor Integrated on 2nm GAA CMOS for LLMs,” IEEE JXCDC, 2026. <a href="https://doi.org/10.1109/jxcdc.2026.3751606">DOI</a>. Fig. 2, CC BY 4.0.</span></figcaption>
+    </figure>
+
+    <figure class="tile">
+      <a class="pic two" href="assets/fig/diamond-current.webp"><img src="assets/fig/diamond-device.webp" width="700" height="466" alt="Micrograph of a diamond transistor, with the gated channel marked 2"><img src="assets/fig/diamond-map.webp" width="700" height="536" alt="Colour map of current density under the gate, brightest at two spots, with arrows showing current direction"></a>
+      <figcaption><span class="key"><b>Current seen inside a transistor</b>, mapped by its magnetic field with micrometre resolution</span>
+      <span class="cite">A. Bathla et al., with K. Saha’s group, “In-Substrate Imaging of Diamond–hBN FET Current via Wide-Field Quantum Diamond Microscopy,” ACS Appl. Electron. Mater. 8, 4936 (2026). <a href="https://doi.org/10.1021/acsaelm.6c00194">DOI</a>. Fig. 3(a, c), from the <a href="https://arxiv.org/abs/2601.15355">arXiv version</a>, CC BY 4.0.</span></figcaption>
+    </figure>
+
+    <figure class="tile">
+      <a class="pic two" href="assets/fig/fefet-ltp.webp"><img src="assets/fig/fefet-device.webp" width="700" height="487" alt="Drawing of a ferroelectric transistor: metal gate, hafnium oxide, silicon dioxide and p-type silicon"><img src="assets/fig/fefet-ltp.webp" width="700" height="523" alt="Graph of FeFET conductance rising with pulse number for gate voltages from 0.5 to 0.95 volts"></a>
+      <figcaption><span class="key"><b>90 × 90 antennas</b> decoded in simulation by oscillators coupled through ferroelectric transistors</span>
+      <span class="cite">H. K. Jadia et al., with D. Bhowmik’s group, “Symbol detection in a MIMO wireless communication system using a FeFET-coupled CMOS ring oscillator array,” Neuromorph. Comput. Eng. 6, 014020 (2026). <a href="https://doi.org/10.1088/2634-4386/ae4cc5">DOI</a>. Fig. 3(a, e), CC BY 4.0.</span></figcaption>
+    </figure>
+  </div>
+  <p class="also"><b>Also in 2026:</b> transistor ageing under real workloads at <a href="https://doi.org/10.1109/irps61424.2026.11499200">IRPS</a>, a smart image-sensor pixel at <a href="https://doi.org/10.1109/vlsitsa69131.2026.11528165">VLSI-TSA</a>, and Prof. Deshpande’s commentary on flexible 3D circuits in <a href="https://doi.org/10.1038/d41586-026-01413-y"><i>Nature</i></a>.</p>
+</div>
+
+<section id="research"><div class="wrap">
+  <h2>Research</h2>
+  <p class="lead">Moving data between memory and processor costs more energy than the computing itself. We work on putting memory, logic and separate chips closer together, from single devices up to full circuits.</p>
+
+  <article class="track" id="ferroelectrics">
+    <div>
+      <h3>Ferroelectric memory</h3>
+      <p>Hafnium zirconium oxide (HZO) keeps its electric polarisation when the power is off, and it can be made at temperatures that finished CMOS chips survive. We use it in three kinds of device.</p>
+      <ul>
+        <li><b>Capacitors (FeRAM).</b> Tungsten/HZO capacitors annealed at 450 °C reach about 62 µC/cm² remnant polarisation (<a href="https://doi.org/10.1109/edtm58488.2024.10511921">EDTM 2024</a>). A 4T-2C cell reads them without erasing the data (<a href="https://doi.org/10.1109/apccas67402.2025.11377311">APCCAS 2025</a>), and we use one to widen the range of an image sensor (<a href="https://doi.org/10.1109/drc69467.2026.11779871">DRC 2026</a>).</li>
+        <li><b>Tunnel junctions (FTJ).</b> Polarisation sets how much current tunnels through a thin barrier, so one device can hold many levels (<a href="https://doi.org/10.1109/jeds.2026.3726994">JEDS 2026</a>).</li>
+        <li><b>Transistors (FeFET).</b> The MirrorBit cell stores 2 bits by polarising the two ends of the channel differently, and can work as storage, search memory or compute memory (<a href="https://doi.org/10.1109/ted.2024.3376312">IEEE TED 2024</a>).</li>
+        <li><b>Models for designers.</b> Heracles (<a href="https://doi.org/10.1109/ted.2025.3615577">IEEE TED 2025</a>) and a defect-aware capacitor model (<a href="https://doi.org/10.1016/j.chip.2026.100232">Chip 2026</a>) bring measured devices into circuit simulation.</li>
+      </ul>
+    </div>
+    <div class="figs two">
+      <figure><a class="pic" href="assets/fig/nvcap.webp"><img loading="lazy" src="assets/fig/nvcap.webp" width="1100" height="946" alt="Measured and simulated capacitance and polarisation loops of a ferroelectric capacitor, and switched polarisation against pulse time"></a>
+      <figcaption>Measured and modelled ferroelectric capacitor. L. Fehlings, N. Raut, M. H. Ali et al., “Defect-Aware Physics-Based Compact Model for Ferroelectric nvCap,” Chip, 2026. <a href="https://doi.org/10.1016/j.chip.2026.100232">DOI</a>. Fig. 3, from the <a href="https://arxiv.org/abs/2511.21267">arXiv version</a>, CC BY 4.0.</figcaption></figure>
+      <figure><a class="pic" href="assets/fig/mirrorbit.webp"><img loading="lazy" src="assets/fig/mirrorbit.webp" width="1100" height="1204" alt="Diagram of a reconfigurable FeFET memory cell that switches between AND and NOR arrays and a search memory"></a>
+      <figcaption>One FeFET cell, three uses. P. Meihar et al., with U. Ganguly’s group and GlobalFoundries, “Ferroelectric MirrorBit-Integrated Field-Programmable Memory Array for the TCAM, Storage, and In-Memory Computing Applications,” IEEE Trans. Electron Devices 71, 2957 (2024). <a href="https://doi.org/10.1109/ted.2024.3376312">DOI</a>. Fig. 1, from the <a href="https://arxiv.org/abs/2307.04705">arXiv version</a>, CC BY 4.0.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="track" id="rram">
+    <div>
+      <h3>Resistive memory (RRAM)</h3>
+      <p>These devices store data as resistance. They are small, need no power to hold a value, and an array of them can multiply a vector by a matrix in one step.</p>
+      <ul>
+        <li><b>Graphene memristors on 2 nm CMOS.</b> With Duke University, a design for running and fine-tuning language models inside the memory (<a href="https://doi.org/10.1109/jxcdc.2026.3751606">JXCDC 2026</a>).</li>
+        <li><b>Tunable-capacitance ReRAM.</b> With IIT Madras, one HfO<sub>x</sub> device with up to 60% capacitance tuning replaces bulky circuitry in a camera pixel (<a href="https://doi.org/10.1109/vlsitsa69131.2026.11528165">VLSI-TSA 2026</a>).</li>
+        <li><b>Write-once memory.</b> With U. Ganguly’s group, an array that resists tampering by heat, with a biasing scheme that cuts average read power by about 1000× (<a href="https://doi.org/10.1109/jeds.2024.3508759">JEDS 2025</a>).</li>
+      </ul>
+    </div>
+    <div class="figs two">
+      <figure><a class="pic" href="assets/fig/otp-array.webp"><img loading="lazy" src="assets/fig/otp-array.webp" width="1100" height="1355" alt="Microscope photo of a fabricated chip with a 14 by 4 memory array, above a circuit diagram of the array and of one cell"></a>
+      <figcaption>Fabricated 14 × 4 array. S. Deshmukh et al., “One-Time Programmable Memory for Ultra-Low Power ANN Inference Accelerator With Security Against Thermal Fault Injection,” IEEE J. Electron Devices Soc. 13, 854 (2025). <a href="https://doi.org/10.1109/jeds.2024.3508759">DOI</a>. Fig. 2, unaltered, CC BY-NC-ND 4.0.</figcaption></figure>
+      <figure><a class="pic" href="assets/fig/memristor-iv.webp"><img loading="lazy" src="assets/fig/memristor-iv.webp" width="1100" height="482" alt="3D view of charge traps in a three-layer oxide, and a graph where simulated and measured current-voltage curves overlap"></a>
+      <figcaption>Simulated traps in the graphene memristor, and its predicted and measured current. X. Zhuang et al., “A Floating-Point In-Memory GeMM/GeMV Macro Enabled by DTCO of Graphene Interfacial Memristor Integrated on 2nm GAA CMOS for LLMs,” IEEE JXCDC, 2026. <a href="https://doi.org/10.1109/jxcdc.2026.3751606">DOI</a>. Fig. 3, CC BY 4.0.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="track" id="oxide">
+    <div>
+      <h3>Oxide transistors for 3D chips</h3>
+      <p>Indium tin oxide (ITO) transistors can be built at low temperature, so they can sit in the wiring layers above finished silicon. They also leak very little when off, so a small cell can hold charge without a large capacitor.</p>
+      <ul>
+        <li><b>Neurons.</b> ITO and hybrid ITO–silicon spiking neurons (<a href="https://doi.org/10.1109/iscas66217.2026.11562856">ISCAS 2026</a>), and a network of them that classifies heartbeats with 94.61% accuracy at a simulated 49.99 nW (<a href="https://doi.org/10.1109/aicas69579.2026.11762205">AICAS 2026</a>).</li>
+        <li><b>Compute-in-memory.</b> A 4T2C ITO memory array designed to stack on 2 nm silicon (<a href="https://doi.org/10.36227/techrxiv.176108094.40760093/v1">3D MIGCIM preprint, 2025</a>).</li>
+        <li><b>Stability.</b> Capping the channel gives up to 1.5× better immunity to bias stress (<a href="https://doi.org/10.1109/icee67165.2025.11409947">ICEE 2025</a>).</li>
+      </ul>
+    </div>
+    <div class="figs">
+      <figure><a class="pic" href="assets/fig/beol-stack.webp"><img loading="lazy" src="assets/fig/beol-stack.webp" width="800" height="711" alt="Cutaway drawing of a chip: silicon transistors at the bottom, seven metal layers above, and a compute-in-memory array on top"></a>
+      <figcaption>The idea: a compute-in-memory array of oxide transistors above the metal layers of a silicon chip. Drawing: DESH group, from the <a href="https://homepages.iitb.ac.in/~veeresh/devices.html">group’s earlier site</a>.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="track" id="packaging">
+    <div>
+      <h3>Packaging and flexible integration</h3>
+      <p>Hetero-integration also means joining chips that were made separately. The group is setting up a flexible packaging process at IIT Bombay, based on FlexTrate, developed by Subramanian Iyer’s group at UCLA. Bare chips are set into a flexible polymer sheet and then wired together with metal lines patterned across it.</p>
+      <p>We have not published on this yet. For the original process, see T. Fukushima et al., “<a href="https://doi.org/10.1109/tcpmt.2018.2871603">Flexible Hybrid Electronics Technology Using Die-First FOWLP for High-Performance and Scalable Heterogeneous System Integration</a>,” IEEE Trans. Compon. Packag. Manuf. Technol. 8, 1738 (2018), from UCLA.</p>
+    </div>
+    <div class="figs">
+      <!-- WAFER PHOTO SLOT. When the photo is ready, save it as assets/fig/flex-wafer.webp
+           and replace the <div class="slot"> below with:
+           <a class="pic" href="assets/fig/flex-wafer.webp"><img loading="lazy" src="assets/fig/flex-wafer.webp" width="W" height="H" alt="Flexible wafer with a metal pattern"></a>
+           Use a crop without people, or get their permission first. -->
+      <figure><div class="slot">Photo to come: one of our first flexible wafers with a metal pattern</div></figure>
+    </div>
+  </article>
+
+  <article class="track" id="circuits">
+    <div>
+      <h3>Circuits and chip design</h3>
+      <p>We design circuits together with the devices, from transistor models to layout, so that a new device is judged by what it does in a system. Much of this work targets gate-all-around CMOS at the 2 nm node.</p>
+      <ul>
+        <li><b>Compute-in-memory accelerators.</b> MiSS-CiM is a 32 × 32 array of processing elements that compute inside SRAM. Its single-cell converter takes 8× less area than a conventional one (<a href="https://doi.org/10.1109/aicas69579.2026.11762030">AICAS 2026</a>).</li>
+        <li><b>Clockless spiking networks.</b> An open-source method for designing asynchronous hardware, which stays within 1% of the software’s accuracy (<a href="https://doi.org/10.1109/apccas64421.2026.11831375">APCCAS 2026</a>).</li>
+        <li><b>Tunnelling circuits.</b> With U. Ganguly’s group, a 0.32 µm² temperature sensor using 2.5 fJ per cycle, made in 45 nm RFSOI (<a href="https://doi.org/10.1109/ted.2024.3469177">IEEE TED 2024</a>).</li>
+      </ul>
+    </div>
+    <div class="figs">
+      <figure><a class="pic" href="assets/fig/gaa-layout.webp"><img loading="lazy" src="assets/fig/gaa-layout.webp" width="1100" height="728" alt="3D model of a gate-all-around transistor cell beside its coloured layout"></a>
+      <figcaption>Gate-all-around device model and standard-cell layout. Image: DESH group, from the <a href="https://homepages.iitb.ac.in/~veeresh/">group’s earlier site</a>.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="track" id="reliability">
+    <div>
+      <h3>Reliability</h3>
+      <p>Transistors slow down as they age, and how fast depends on what they are asked to do. Designers usually assume an average stress. We estimate ageing from the signals a real workload produces.</p>
+      <ul>
+        <li><b>Ageing under real workloads.</b> In a 2 nm RISC-V arithmetic unit, workload stress slowed the critical paths more than the standard 50% assumption, and changed which path was slowest (C. Dhole et al., with S. Mahapatra, <a href="https://doi.org/10.1109/irps61424.2026.11499200">IRPS 2026</a>).</li>
+        <li><b>Tunnelling-mode silicon.</b> About 17% current degradation projected over ten years, similar to normal operation (S. Patil et al., with U. Ganguly’s group, <a href="https://doi.org/10.1109/ted.2024.3462377">IEEE TED 2024</a>).</li>
+      </ul>
+    </div>
+    <div class="figs">
+      <figure>
+      <svg viewBox="0 0 520 250" role="img" aria-label="Bar sketch of the delay of two circuit paths. Path A is slowest when new and after average stress. Path B becomes slowest after a real workload." style="width:100%;height:auto;background:#fff" font-family="Segoe UI,system-ui,sans-serif" font-size="14" fill="#16191f">
+        <g><text x="0" y="42">New chip</text><rect x="150" y="16" width="250" height="18" fill="#0a5c73"/><rect x="150" y="38" width="232" height="18" fill="#f4b41a"/><text x="408" y="30">A slowest</text></g>
+        <g><text x="0" y="112">After 50% stress</text><rect x="150" y="86" width="274" height="18" fill="#0a5c73"/><rect x="150" y="108" width="254" height="18" fill="#f4b41a"/><text x="432" y="100">A slowest</text></g>
+        <g><text x="0" y="182">After real workload</text><rect x="150" y="156" width="286" height="18" fill="#0a5c73"/><rect x="150" y="178" width="300" height="18" fill="#f4b41a"/><text x="456" y="192">B slowest</text></g>
+        <g font-size="13" fill="#555e6b"><rect x="150" y="224" width="12" height="12" fill="#0a5c73"/><text x="168" y="235">Path A</text><rect x="230" y="224" width="12" height="12" fill="#f4b41a"/><text x="248" y="235">Path B</text><text x="330" y="235">Longer bar: slower path</text></g>
+      </svg>
+      <figcaption>Sketch of the IRPS 2026 finding, drawn for this site. The bar lengths are illustrative, not data.</figcaption></figure>
+    </div>
+  </article>
+</div></section>
+
+<section id="people"><div class="wrap">
+  <h2>People</h2>
+  <p class="lead">Names come from the group’s papers and its public pages.</p>
+  <div class="cols">
+    <div class="panel"><h3>Prof. Veeresh Deshpande</h3>
+      <ul>
+        <li>Associate Professor, IIT Bombay <span>since Apr 2023</span></li>
+        <li>Deputy Head of Institute, Helmholtz-Zentrum Berlin <span>2019–2023</span></li>
+        <li>Researcher, imec, Belgium <span>2017–2018</span></li>
+        <li>Postdoctoral Researcher, IBM Zurich <span>2014–2017</span></li>
+        <li>Staff Research Engineer, IBM Semiconductor R&amp;D Centre, India <span>2012–2014</span></li>
+        <li>PhD, CEA-Leti, France</li>
+      </ul></div>
+    <div class="panel"><h3>PhD students</h3>
+      <ul>
+        <li>Aakash Deshpande <span>ITO transistors and their stability</span></li>
+        <li>Amit Kumar</li>
+        <li>Harshitha Gangu <span>oxide-transistor neurons and compute-in-memory</span></li>
+        <li>Md. Hanif Ali <span>HZO and HfO<sub>2</sub> ferroelectric capacitors</span></li>
+        <li>Nihal Raut <span>ferroelectric tunnel junctions, memory cells and image sensors</span></li>
+      </ul></div>
+    <div class="panel"><h3>Engineers</h3>
+      <ul>
+        <li>Sai Shubham <span>2 nm compute-in-memory design</span></li>
+        <li>Sandeep Kumar</li>
+      </ul></div>
+    <div class="panel"><h3>Master’s students and paper co-authors</h3>
+      <ul>
+        <li>Chinmay Dhole <span>workload-dependent ageing in 2 nm logic</span></li>
+        <li>Karan Jaiswal <span>2 nm compute-in-memory design</span></li>
+        <li>Ranie S. Jeyakumar <span>oxide-transistor circuits</span></li>
+        <li>Vatika Jhanjee <span>ferroelectric memory cells</span></li>
+        <li>Gunanjan Reddy</li>
+        <li>Shahrukh Uddin</li>
+      </ul></div>
+  </div>
+</div></section>
+
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <p class="lead">Papers from Prof. Deshpande’s earlier posts are labelled with the institute, including those that appeared after he moved. His patents are on <a href="https://scholar.google.com/citations?user=HZabJYoAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+  <div class="filters" role="group" aria-label="Filter publications" hidden>
+    <button type="button" data-show="all" aria-pressed="true">All</button>
+    <button type="button" data-show="iitb" aria-pressed="false">IIT Bombay</button>
+    <button type="button" data-show="earlier" aria-pressed="false">Earlier posts</button>
+  </div>
+<!-- PUBS START -->
+<section class="year"><h3>2026</h3>
+<ol>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1016/j.chip.2026.100232">Defect-Aware Physics-Based Compact Model for Ferroelectric nvCap: From TCAD Calibration to Circuit Co-Design</a><span class="a">Luca Fehlings, Nihal Raut, Md. Hanif Ali, Francesco Maria Puglisi, Andrea Padovani, <b>Veeresh Deshpande</b>, Erika Covi</span><span class="r"><i>Chip</i>, 100232, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/apccas64421.2026.11831375">A Fully Asynchronous Algorithm–Hardware Co-Design Methodology for Quantized Spiking Neural Networks</a><span class="a">Affaan Fakih, Harshitha Gangu, Shreesh Nagral, Laxmeesha Somappa, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)</i>, 1–5, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/aicas69579.2026.11762030">MiSS-CiM: Mixed-Signal SRAM based Compute-in-Memory Systolic Accelerator for Efficient DNN Inference in 2 nm GAA CMOS</a><span class="a">Sai Shubham, Harsh Kakadiya, Karan Jaiswal, Megha S, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS)</i>, 576–580, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/aicas69579.2026.11762205">3D Monolithic Integrated SNN for Ultra-Low Energy ECG Arrhythmia Classification</a><span class="a">Shreesh Nagral, Harshitha Gangu, Laxmeesha Somappa, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE 8th International Conference on Artificial Intelligence Circuits and Systems (AICAS)</i>, 240–244, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1021/acsaelm.6c00194">In-Substrate Imaging of Diamond–hBN FET Current via Wide-Field Quantum Diamond Microscopy</a><span class="a">Anuj Bathla, Subrat Kumar Pradhan, Ajit Kumar Dash, Prabhat Anand, M. Girish Chandra, Kenji Watanabe, Takashi Taniguchi, Akshay Singh, <b>Veeresh Deshpande</b>, Kasturi Saha</span><span class="r"><i>ACS Applied Electronic Materials</i> 8 (12), 4936–4942, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1038/d41586-026-01413-y">Transistors on a roll: 3D circuits built from stacks of flexible membranes</a><span class="a"><b>Veeresh Deshpande</b></span><span class="r"><i>Nature</i> 654 (8119), 599–600, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/iscas66217.2026.11562856">3D Monolithic Integrated Indium Tin Oxide-Silicon Hybrid Leaky Integrate and Fire Neuron</a><span class="a">Harshitha Gangu, Aakash Deshpande, Ranie S. Jeyakumar, Sahil Rakesh Wani, Abhishek Ajit Kadam, Udayan Ganguly, Laxmeesha Somappa, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE International Symposium on Circuits and Systems (ISCAS)</i>, 2128–2132, 2026.</span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1002/adfm.202527736">A New Threshold Switching Device With Tunable Negative Differential Resistance Based on ErMnO<sub>3</sub> Polymorphs</a><span class="a">Rong Wu, Florian Maudet, Thanh Luan Phan, Wassim Hamouda, Richard Schroedter, Ahmet Samil Demirkol, Ronald Tetzlaff, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Advanced Functional Materials</i> 36 (44), e27736, 2026. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/vlsitsa69131.2026.11528165">Smart Pixel with TCReRAM: Tunable Capacitance for Analog Conversion Gain in Next-Generation Imaging Systems</a><span class="a">Shubham Pande, Salil Chourasia, Krisha Suthar, Sandeep Kumar, <b>Veeresh Deshpande</b>, Andrea Padovani, Luca Larcher, Gaurav Thareja, Bhaswar Chakrabarti</span><span class="r"><i>International VLSI Symposium on Technology, Systems and Applications (VLSI TSA)</i>, 1–2, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/irps61424.2026.11499200">Workload Dependent NBTI Aging Analysis in 2 nm GAA RISC-V ALU</a><span class="a">Chinmay Dhole, Megha S, Mainak Saha, Laxmeesha Somappa, Souvik Mahapatra, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE International Reliability Physics Symposium (IRPS)</i>, 1–6, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1088/2634-4386/ae4cc5">Symbol detection in a MIMO wireless communication system using a FeFET-coupled CMOS ring oscillator array</a><span class="a">Harsh Kumar Jadia, Abhinaba Ghosh, Md Hanif Ali, Syed Farid Uddin, Sathish N, Shirshendu Mandal, Nihal Raut, Halid Mulaosmanovic, Stefan Dünkel, Sven Beyer, Suraj Amonkar, Udayan Ganguly, <b>Veeresh Deshpande</b>, Debanjan Bhowmik</span><span class="r"><i>Neuromorphic Computing and Engineering</i> 6 (1), 014020, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/jeds.2026.3726994">Improved Conductance Window in Bilayer FTJs Using Asymmetric Multipulse Wake-Up</a><span class="a">Nihal Raut, Md Hanif Ali, Harshitha Gangu, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE Journal of the Electron Devices Society</i>, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/jxcdc.2026.3751606">A Floating-Point In-Memory GeMM/GeMV Macro Enabled by DTCO of Graphene Interfacial Memristor Integrated on 2nm GAA CMOS for LLMs</a><span class="a">Xudong Zhuang, Hintsa F. Hishe, Sai Shubham, Tomohisa Kawakami, …, <b>Veeresh Deshpande</b>, … (15 authors)</span><span class="r"><i>IEEE Journal on Exploratory Solid-State Computational Devices and Circuits</i>, 2026.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/drc69467.2026.11779871">Self-Adaptive Hybrid CMOS-FeCAP Image Sensor for Dynamic Range Enhancement</a><span class="a">N. Raut, S. Kumar, S. Pande, S. Chourasia, B. Chakrabarti, <b>V. Deshpande</b></span><span class="r"><i>Device Research Conference (DRC)</i>, 1–2, 2026.</span></li>
+</ol></section>
+<section class="year"><h3>2025</h3>
+<ol>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/icee67165.2025.11409947">Channel Encapsulation and Annealing Optimization for Robust Bottom-Gate ITO FETs</a><span class="a">Aakash Deshpande, Nihal Raut, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE 7th International Conference on Emerging Electronics (ICEE)</i>, 1–4, 2025.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/icee67165.2025.11409965">An Asymmetric Multipulse Wake-up Scheme for Enhancement of ON current in Bilayer Ferroelectric Tunnel Junctions</a><span class="a">Nihal Raut, Md Hanif Ali, Vansh Aggarwal, Aakash Deshpande, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE 7th International Conference on Emerging Electronics (ICEE)</i>, 1–4, 2025.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.36227/techrxiv.176108094.40760093/v1">3D MIGCIM: A Material-Device-Circuit Co-Design for 3D Monolithic Integrated 4T2C ITO Gain Cell Compute-In-Memory on 2 nm GAA CMOS</a><span class="a">Harshitha Gangu, Aakash Deshpande, Sai Shubham, Harsh Kakadiya, Karan Jaiswal, Megha S, Ranie S Jeyakumar, Marco A Villena, Gaurav Thareja, Laxmeesha Somappa, <b>Veeresh Deshpande</b></span><span class="r"><i>TechRxiv (preprint)</i>, 2025.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/apccas67402.2025.11377311">Novel 4T-2C Ferroelectric Non-Volatile Memory Cell Featuring Non-Destructive Read</a><span class="a">Nihal Raut, Harshitha Gangu, Vatika Jhanjee, Abhishek Kadam, <b>Veeresh Deshpande</b></span><span class="r"><i>IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)</i>, 1–5, 2025.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/ted.2025.3615577">Heracles: A HfO<sub>2</sub> Ferroelectric Capacitor Compact Model for Efficient Circuit Simulations</a><span class="a">Luca Fehlings, Md Hanif Ali, Paolo Gibertini, Egidio A. Gallicchio, Udayan Ganguly, <b>Veeresh Deshpande</b>, Erika Covi</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 72 (11), 6009–6014, 2025.</span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.sse.2025.109255">CMOS back-end-of-line integration of bilayer ferroelectric tunnel junction in 1-transistor-1-capacitor circuit</a><span class="a">Keerthana Shajil Nair, Muhammad Hamid Raza, Catherine Dubourdieu, <b>Veeresh Deshpande</b></span><span class="r"><i>Solid-State Electronics</i> 230, 109255, 2025. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1038/s43246-025-00929-6">Valence-change bipolar resistive switching devices based on ErMnO3 polymorphs</a><span class="a">Rong Wu, Florian Maudet, Thanh Luan Phan, Sebastian W. Schmitt, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Communications Materials</i> 6 (1), 202, 2025. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1002/aelm.202400765">Amorphous Gallium‐Oxide‐Based Non‐Filamentary Memristive Device with Highly Repeatable Multiple Resistance States</a><span class="a">Onur Toprak, Florian Maudet, Markus Wollgarten, Charlotte Van Dijck, Roland Thewes, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Advanced Electronic Materials</i> 11 (8), 2400765, 2025. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/edtm61175.2025.11040859">Enabling Floating Body Effect in Bulk-Si Transistor for Area and Energy-Efficient Spiking Neuron</a><span class="a">Shubham Patil, Hemant Hajare, Abhishek Kadam, Jay Sonawane, Shreyas Deshmukh, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>9th IEEE Electron Devices Technology &amp; Manufacturing Conference (EDTM)</i>, 1–3, 2025.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/ted.2024.3507758">Design Space and Variability Analysis of SOI MOSFET for Ultralow-Power Band-to-Band Tunneling Neurons</a><span class="a">Jay Sonawane, Shubham Patil, Abhishek Kadam, Ajay Kumar Singh, Sandip Lashkare, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 72 (1), 500–506, 2025.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/jeds.2024.3508759">One-Time Programmable Memory for Ultra-Low Power ANN Inference Accelerator With Security Against Thermal Fault Injection</a><span class="a">Shreyas Deshmukh, Ankit Bende, Diti Sanghai, Vivek Saraswat, Anmol Biswas, Abhishek Kadam, Shubham Patil, Ajay Kumar Singh, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>IEEE Journal of the Electron Devices Society</i> 13, 854–862, 2025.</span></li>
+</ol></section>
+<section class="year"><h3>2024</h3>
+<ol>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1016/j.tsf.2024.140559">Structural and electrical characterization of phase evolution in epitaxial Gd2O3 due to anneal temperature for silicon on insulator application</a><span class="a">Nishant Saurabh, Shubham Patil, Paritosh Meihar, Sandeep Kumar, Anand Sharma, BhaveshKumar Kamaliya, Rakesh G. Mote, Sandip Lashkare, Apurba Laha, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>Thin Solid Films</i> 808, 140559, 2024.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/ted.2024.3469177">Area and Energy-Efficient Quantum Tunneling-Based Thermal Sensor on 45nm RFSOI Technology</a><span class="a">Shubham V. Patil, Abhishek A. Kadam, Jay Sonawane, Shreyas Deshmukh, R. Gaurav, Ajay Kumar Singh, Sandip Lashkare, <b>Veeresh Vidyadhar Deshpande</b>, Laxmeesha Somappa, Udayan Ganguly</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 71 (11), 7208–7212, 2024.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/ted.2024.3462377">Reliability of Tunneling Regime for Silicon on Insulator-Based Neuron</a><span class="a">Shubham Patil, Abhishek Kadam, Rashmi Saikia, Jay Sonawane, Karansingh Thakor, Ajay Kumar Singh, R. Gaurav, Nihar Ranjan Mohapatra, Sandip Lashkare, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 71 (11), 6514–6519, 2024.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1016/j.tsf.2024.140529">Engineering wafer scale single-crystalline Si growth on epitaxial Gd2O3/Si(111) substrate using radio frequency sputtering for silicon on insulator application</a><span class="a">Shubham Patil, Adityanarayan H Pandey, Swagata Bhunia, Sandip Lashkare, Apurba Laha, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>Thin Solid Films</i> 806, 140529, 2024.</span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1063/5.0217270">Laser-induced spectral tuning of single quantum dots embedded into microposts cladded with HfO2</a><span class="a">P. Mudi, C.-W. Shih, M. Holzer, M. Elhajhasan, I. Limame, I. Hüllen, C. C. Palekar, S. Banerjee, A. Koulas-Simos, K. Gaur, <b>V. Deshpande</b>, C. Dubourdieu, G. Callsen, S. Reitzenstein</span><span class="r"><i>Applied Physics Letters</i> 125 (5), 053502, 2024. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1088/1361-6528/ad4713">Shaping single crystalline BaTiO<sub>3</sub> nanostructures by focused neon or helium ion milling</a><span class="a">I I Olaniyan, S W Schmitt, J Albert, J Garcia Fernandez, C Marcelot, R Cours, <b>V Deshpande</b>, N Cherkashin, S Schamm-Chardon, D J Kim, C Dubourdieu</span><span class="r"><i>Nanotechnology</i> 35 (33), 335301, 2024. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/ted.2024.3376312">Ferroelectric MirrorBit-Integrated Field-Programmable Memory Array for the TCAM, Storage, and In-Memory Computing Applications</a><span class="a">Paritosh Meihar, Rowtu Srinu, Sandip Lashkare, Ajay Kumar Singh, Halid Mulaosmanovic, <b>Veeresh Deshpande</b>, Stefan Dünkel, Sven Beyer, Udayan Ganguly</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 71 (5), 2957–2962, 2024.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/edtm58488.2024.10512244">Indigenous back-end-of-line compatible SiO<sub>2</sub>-based One-Time Programmable Memory for Secured Spiking Neural Network Inference Accelerator</a><span class="a">Shreyas Deshmukh, Anmol Biswas, Abhishek Kadam, Ajay K. Singh, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>8th IEEE Electron Devices Technology &amp; Manufacturing Conference (EDTM)</i>, 1–3, 2024.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/edtm58488.2024.10511921">Enhanced Polarization, Endurance, and Long Retention in Low Temperature Processed W/Hf<sub>0.5</sub>Zr<sub>0.5</sub>O<sub>2</sub>/W Ferroelectric Capacitor for Back-End-of-Line Integration</a><span class="a">Md Hanif Ali, Adityanarayan Pandey, Soham Shirodkar, Rowtu Srinu, Paritosh Meihar, Udayan Ganguly, <b>Veeresh Deshpande</b></span><span class="r"><i>8th IEEE Electron Devices Technology &amp; Manufacturing Conference (EDTM)</i>, 1–3, 2024.</span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1016/j.tsf.2024.140272">Highly oriented crystalline si on epitaxial Gd2O3/Si(111) substrate using low-cost Radio Frequency sputtering for Silicon on Insulator application</a><span class="a">Shubham Patil, Sandeep Kumar, Adityanarayan H Pandey, Swagata Bhunia, Bhaveshkumar Kamaliya, Anand Sharma, Sandip Lashkare, Rakesh G. Mote, Apurba Laha, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>Thin Solid Films</i> 793, 140272, 2024.</span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1002/sstr.202300494">Electrochemical Metallization Memristive Devices with Al Active Electrode Using Engineered Mixed Hexagonal/Orthorhombic Polycrystalline YMnO<sub>3</sub></a><span class="a">Rong Wu, Sebastian W. Schmitt, Florian Maudet, Dong Jik Kim, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Small Structures</i> 5 (5), 2300494, 2024. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1038/s41467-024-44690-9">Electrically induced cancellation and inversion of piezoelectricity in ferroelectric Hf0.5Zr0.5O2</a><span class="a">Haidong Lu, Dong-Jik Kim, Hugo Aramberri, Marco Holzer, Pratyush Buragohain, Sangita Dutta, Uwe Schroeder, <b>Veeresh Deshpande</b>, Jorge Íñiguez, Alexei Gruverman, Catherine Dubourdieu</span><span class="r"><i>Nature Communications</i> 15 (1), 860, 2024. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+</ol></section>
+<section class="year"><h3>2023</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.29363/nanoge.neuronics.2024.020">HfO2/GaOx Bilayer Resistive Switching Devices for Neural Activity Processing</a><span class="a">Onur Toprak, Florian Maudet, Tom Stumpp, Peter Jones, Roland Thewes, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Proceedings of the Neuronics Conference</i>, 2023. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="iitb"><a class="t" href="https://doi.org/10.1109/ted.2023.3319278">Evolution of Ferroelectricity With Annealing Temperature and Thickness in Sputter Deposited Undoped HfO<sub>2</sub> on Silicon</a><span class="a">Hanif Ali, Adityanarayan Pandey, Rowtu Srinu, Paritosh Meihar, Shubham Patil, Sandip Lashkare, <b>Veeresh Deshpande</b>, Udayan Ganguly</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 70 (11), 6034–6041, 2023.</span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1063/5.0148068">Roadmap on ferroelectric hafnia- and zirconia-based materials and devices</a><span class="a">José P. B. Silva, Ruben Alcala, Uygar E. Avci, Nick Barrett, …, <b>Veeresh Deshpande</b>, … (51 authors)</span><span class="r"><i>APL Materials</i> 11 (8), 089201, 2023. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.sse.2023.108717">Amorphous GaOx based charge trap memory device for neuromorphic applications</a><span class="a">C. Van Dijck, F. Maudet, C. Dubourdieu, <b>V. Deshpande</b></span><span class="r"><i>Solid-State Electronics</i> 207, 108717, 2023. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1088/1361-6528/acbcd7">Insights on the variability of Cu filament formation in the SiO<sub>2</sub> electrolyte of quantized-conductance conductive bridge random access memory devices</a><span class="a">Florian Maudet, Adnan Hammud, Markus Wollgarten, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Nanotechnology</i> 34 (24), 245203, 2023. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1021/acsaelm.2c01492">Cycling Waveform Dependent Wake-Up and ON/OFF Ratio in Al<sub>2</sub>O<sub>3</sub>/Hf<sub>0.5</sub>Zr<sub>0.5</sub>O<sub>2</sub> Ferroelectric Tunnel Junction Devices</a><span class="a">Keerthana Shajil Nair, Marco Holzer, Catherine Dubourdieu, <b>Veeresh Deshpande</b></span><span class="r"><i>ACS Applied Electronic Materials</i> 5 (3), 1478–1488, 2023. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1117/12.2664322">Investigation of the role of the dielectric matrix in Cu/SiO2/W CBRAM for neuromorphic applications</a><span class="a">Florian Maudet, Morgane Lebarbe, Dini Marlina, Adnan Hammud, Markus Wollgarten, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Oxide-based Materials and Devices XIV</i>, 66, 2023. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+</ol></section>
+<section class="year"><h3>2022</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/icecs202256217.2022.9970799">A Ferroelectric Tunnel Junction-based Integrate-and-Fire Neuron</a><span class="a">P. Gibertini, L. Fehlings, S. Lancaster, Q. T. Duong, T. Mikolajick, C. Dubourdieu, S. Slesazeck, E. Covi, <b>V. Deshpande</b></span><span class="r"><i>29th IEEE International Conference on Electronics, Circuits and Systems (ICECS)</i>, 1–4, 2022. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/fleps53764.2022.9781597">Challenges and Perspectives for Energy-efficient Brain-inspired Edge Computing Applications (Invited Paper)</a><span class="a">Erika Covi, Suzanne Lancaster, Stefan Slesazeck, <b>Veeresh Deshpande</b>, Thomas Mikolajick, Catherine Dubourdieu</span><span class="r"><i>IEEE International Conference on Flexible and Printable Sensors and Systems (FLEPS)</i>, 1–4, 2022. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ted.2022.3175684">Charge-Trapping-Induced Compensation of the Ferroelectric Polarization in FTJs: Optimal Conditions for a Synaptic Device Operation</a><span class="a">R. Fontanini, M. Segatto, K. S. Nair, M. Holzer, F. Driussi, I. Hausler, C. T. Koch, C. Dubourdieu, <b>V. Deshpande</b>, D. Esseni</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 69 (7), 3694–3699, 2022. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1117/12.2620759">Back-gated devices from amorphous GaOx grown by ALD for BEOL integration</a><span class="a">Catherine Dubourdieu, Charlotte Van Dijck, Sourish Banerjee, Florian Maudet, <b>Veeresh Deshpande</b></span><span class="r"><i>Oxide-based Materials and Devices XIII</i>, 55, 2022. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+</ol></section>
+<section class="year"><h3>2021</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1021/acsaelm.1c00569">Sub-10 nm Probing of Ferroelectricity in Heterogeneous Materials by Machine Learning Enabled Contact Kelvin Probe Force Microscopy</a><span class="a">Sebastian W. Schmitt, Rama K. Vasudevan, Maurice Seifert, Albina Y. Borisevich, <b>Veeresh Deshpande</b>, Sergei V. Kalinin, Catherine Dubourdieu</span><span class="r"><i>ACS Applied Electronic Materials</i> 3 (10), 4409–4417, 2021. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1116/6.0001207">Effect of O2 plasma exposure time during atomic layer deposition of amorphous gallium oxide</a><span class="a">Hanno Kröncke, Florian Maudet, Sourish Banerjee, Jürgen Albert, Sven Wiesner, <b>Veeresh Deshpande</b>, Catherine Dubourdieu</span><span class="r"><i>Journal of Vacuum Science &amp; Technology A: Vacuum, Surfaces, and Films</i> 39 (5), 052408, 2021. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.sse.2021.108054">CMOS back-end-of-line compatible ferroelectric tunnel junction devices</a><span class="a"><b>Veeresh Deshpande</b>, Keerthana Shajil Nair, Marco Holzer, Sourish Banerjee, Catherine Dubourdieu</span><span class="r"><i>Solid-State Electronics</i> 186, 108054, 2021. <span class="at">at Helmholtz-Zentrum Berlin</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1063/5.0036520">Self-aligned gates for scalable silicon quantum computing</a><span class="a">Simon Geyer, Leon C. Camenzind, Lukas Czornomaz, <b>Veeresh Deshpande</b>, Andreas Fuhrer, Richard J. Warburton, Dominik M. Zumbühl, Andreas V. Kuhlmann</span><span class="r"><i>Applied Physics Letters</i> 118 (10), 104004, 2021. <span class="at">at IBM Research Zurich</span></span></li>
+</ol></section>
+<section class="year"><h3>2019</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/iedm19573.2019.8993539">First demonstration of III-V HBTs on 300 mm Si substrates using nano-ridge engineering</a><span class="a">A. Vais, L. Witters, Y. Mols, A. S. Hernandez, …, <b>V. Deshpande</b>, … (17 authors)</span><span class="r"><i>IEEE International Electron Devices Meeting (IEDM)</i>, 9.1.1–9.1.4, 2019. <span class="at">at imec</span></span></li>
+</ol></section>
+<section class="year"><h3>2018</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/iedm.2018.8614654">First Demonstration of 3D stacked Finfets at a 45nm fin pitch and 110nm gate pitch technology on 300mm wafers</a><span class="a">A. Vandooren, J. Franco, Z. Wu, B. Parvais, …, <b>V. Deshpande</b>, … (33 authors)</span><span class="r"><i>IEEE International Electron Devices Meeting (IEDM)</i>, 7.1.1–7.1.4, 2018. <span class="at">at imec</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ted.2018.2871265">3-D Sequential Stacked Planar Devices Featuring Low-Temperature Replacement Metal Gate Junctionless Top Devices With Improved Reliability</a><span class="a">A. Vandooren, J. Franco, B. Parvais, Z. Wu, …, <b>V. Deshpande</b>, … (34 authors)</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 65 (11), 5165–5171, 2018. <span class="at">at imec</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/icsict.2018.8565822">Semiconductor Technologies for next Generation Mobile Communications</a><span class="a">N. Collaert, A. Alian, S.-H. Chen, <b>V. Deshpande</b>, … (17 authors)</span><span class="r"><i>14th IEEE International Conference on Solid-State and Integrated Circuit Technology (ICSICT)</i>, 1–4, 2018. <span class="at">at imec</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1063/1.5048097">Ambipolar quantum dots in undoped silicon fin field-effect transistors</a><span class="a">Andreas V. Kuhlmann, <b>Veeresh Deshpande</b>, Leon C. Camenzind, Dominik M. Zumbühl, Andreas Fuhrer</span><span class="r"><i>Applied Physics Letters</i> 113 (12), 122107, 2018. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/essderc.2018.8486857">Scaling CMOS beyond Si FinFET: an analog/RF perspective</a><span class="a">B. Parvais, G. Hellings, M. Simicic, P. Weckx, J. Mitard, D. Jang, <b>V. Deshpande</b>, B. van Liempc, A. Veloso, A. Vandooren, N. Waldron, P. Wambacq, N. Collaert, D. Verkest</span><span class="r"><i>48th European Solid-State Device Research Conference (ESSDERC)</i>, 158–161, 2018. <span class="at">at imec</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/icicdt.2018.8399777">Sequential 3D: Key integration challenges and opportunities for advanced semiconductor scaling</a><span class="a">Anne Vandooren, Liesbeth Johanna Witters, Jacopo Franco, Arindam Mallik, …, <b>Veeresh Vidyadhar Deshpande</b>, … (25 authors)</span><span class="r"><i>IEEE International Conference on IC Design and Technology (ICICDT)</i>, 145–148, 2018. <span class="at">at imec</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/vlsit.2018.8510631">InGaAs-on-Insulator MOSFETs Featuring Scaled Logic Devices and Record RF Performance</a><span class="a">C. B. Zota, C. Convertino, <b>V. Deshpande</b>, T. Merkle, M. Sousa, D. Caimi, L. Czomomaz</span><span class="r"><i>IEEE Symposium on VLSI Technology</i>, 165–166, 2018. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ted.2018.2824021">Impact of Floating Body Effect, Back-Gate Traps, and Trap-Assisted Tunneling on Scaled In<sub>0.53</sub>Ga<sub>0.47</sub>As Ultrathin-Body MOSFETs and Mitigation Measures</a><span class="a">Saurabh Sant, Paulina Aguirre, Herwig Hahn, <b>Veeresh Deshpande</b>, Lukas Czornomaz, Andreas Schenk</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 65 (6), 2578–2584, 2018. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/b978-0-08-102061-6.00010-0">Circuits</a><span class="a"><b>V. Deshpande</b>, J. Fompeyrine, L. Czornomaz</span><span class="r"><i>High Mobility Materials for CMOS Applications</i>, 339–367, 2018. <span class="at">at IBM Research Zurich</span></span></li>
+</ol></section>
+<section class="year"><h3>2017</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/iedm.2017.8268410">A scaled replacement metal gate InGaAs-on-Insulator n-FinFET on Si with record performance</a><span class="a">H. Hahn, <b>V. Deshpande</b>, E. Caruso, S. Sant, E. O&#x27;Connor, Y. Baumgartner, M. Sousa, D. Caimi, A. Olziersky, P. Palestri, L. Selmi, A. Schenk, L. Czornomaz</span><span class="r"><i>IEEE International Electron Devices Meeting (IEDM)</i>, 17.5.1–17.5.4, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ted.2017.2755662">Demonstration of 3-D SRAM Cell by 3-D Monolithic Integration of InGaAs n-FinFETs on FDSOI CMOS With Interlayer Contacts</a><span class="a"><b>Veeresh Deshpande</b>, H. Hahn, E. O&#x27;Connor, Y. Baumgartner, D. Caimi, M. Sousa, H. Boutry, J. Widiez, L. Brevard, C. Le Royer, M. Vinet, J. Fompeyrine, L. Czornomaz</span><span class="r"><i>IEEE Transactions on Electron Devices</i> 64 (11), 4503–4509, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/essderc.2017.8066637">Hybrid InGaAs/SiGe CMOS circuits with 2D and 3D monolithic integration</a><span class="a"><b>V. Deshpande</b>, H. Hahn, V. Djara, E. O&#x27;Connor, D. Caimi, M. Sousa, J. Fompeyrine, L. Czornomaz</span><span class="r"><i>47th European Solid-State Device Research Conference (ESSDERC)</i>, 244–247, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.23919/vlsit.2017.7998205">First demonstration of 3D SRAM through 3D monolithic integration of InGaAs n-FinFETs on FDSOI Si CMOS with inter-layer contacts</a><span class="a"><b>V. Deshpande</b>, H. Hahn, E. O&#x27;Connor, Y. Baumgartner, M. Sousa, D. Caimi, H. Boutry, J. Widiez, L. Brevard, C. Le Royer, M. Vinet, J. Fompeyrine, L. Czornomaz</span><span class="r"><i>Symposium on VLSI Technology</i>, T74–T75, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1149/07705.0173ecst">(Invited) Bringing III-Vs into CMOS: From Materials to Circuits</a><span class="a">Lukas Czornomaz, <b>Veeresh Vidyadhar Deshpande</b>, Eamon O&#x27;Connor, Daniele Caimi, Marilyne Sousa, Jean Fompeyrine</span><span class="r"><i>ECS Transactions</i> 77 (5), 173–184, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.7567/jjap.56.04ca05">Three-dimensional monolithic integration of III–V and Si(Ge) FETs for hybrid CMOS and beyond</a><span class="a"><b>Veeresh Deshpande</b>, Vladimir Djara, Eamon O’Connor, Pouya Hashemi, Thomas Morf, Karthik Balakrishnan, Daniele Caimi, Marilyne Sousa, Jean Fompeyrine, Lukas Czornomaz</span><span class="r"><i>Japanese Journal of Applied Physics</i> 56 (4S), 04CA05, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.sse.2016.10.034">DC and RF characterization of InGaAs replacement metal gate (RMG) nFETs on SiGe-OI FinFETs fabricated by 3D monolithic integration</a><span class="a"><b>V. Deshpande</b>, V. Djara, E. O&#x27;Connor, P. Hashemi, K. Balakrishnan, D. Caimi, M. Sousa, L. Czornomaz, J. Fompeyrine</span><span class="r"><i>Solid-State Electronics</i> 128, 87–91, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.sse.2016.10.019">Back-gated InGaAs-on-insulator lateral N+NN+ MOSFET: Fabrication and typical conduction mechanisms</a><span class="a">H.J. Park, L. Pirro, L. Czornomaz, I. Ionica, M. Bawedin, V. Djara, <b>V. Deshpande</b>, S. Cristoloveanu</span><span class="r"><i>Solid-State Electronics</i> 128, 80–86, 2017. <span class="at">at IBM Research Zurich</span></span></li>
+</ol></section>
+<section class="year"><h3>2016</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.7567/ssdm.2016.a-4-01">InGaAs-on-Si(Ge) 3D Monolithic Integration for CMOS and More-than-Moore Technologies</a><span class="a"><b>V. V. Deshpande</b>, V. Djara, T. Morf, P. Hashemi, E. O&#x27;Connor, K. Balakrishnan, D. Caimi, M. Sousa, J. Fompeyrine, L. Czornomaz</span><span class="r"><i>Extended Abstracts of the 2016 International Conference on Solid State Devices and Materials</i>, 2016. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/drc.2016.7548447">Theoretical and experimental analysis of capacitance and mobility in InGaAs</a><span class="a">F. M. Bufler, M. Frey, A. Erlebach, <b>V. Deshpande</b>, L. Czornomaz, V. Djara, E. O&#x27;Connor, D. Caimi, J. Fompeyrine</span><span class="r"><i>74th Annual Device Research Conference (DRC)</i>, 1–2, 2016. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/vlsit.2016.7573391">First demonstration of InGaAs/SiGe CMOS inverters and dense SRAM arrays on Si using selective epitaxy and standard FEOL processes</a><span class="a">L. Czornomaz, V. Djara, <b>V. Deshpande</b>, E. O&#x27;Connor, M. Sousa, D. Caimi, K. Cheng, J. Fompeyrine</span><span class="r"><i>IEEE Symposium on VLSI Technology</i>, 1–2, 2016. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/led.2015.2514080">CMOS-Compatible Replacement Metal Gate InGaAs-OI FinFET With I<sub>ON</sub> = 156 µA/µm at V<sub>DD</sub> = 0.5 V and I<sub>OFF</sub> = 100 nA/µm</a><span class="a">Vladimir Djara, <b>Veeresh Deshpande</b>, Marilyne Sousa, Daniele Caimi, Lukas Czornomaz, Jean Fompeyrine</span><span class="r"><i>IEEE Electron Device Letters</i> 37 (2), 169–172, 2016. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ulis.2016.7440063">Volume and interface conduction in InGaAs junctionless transistors</a><span class="a">L. Pirro, H. J. Park, I. Ionica, M. Bawedin, S. Cristoloveanu, L. Czornomaz, V. Djara, <b>V. Deshpande</b></span><span class="r"><i>Joint International EUROSOI Workshop and International Conference on Ultimate Integration on Silicon (EUROSOI-ULIS)</i>, 104–107, 2016. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ulis.2016.7440091">Fabrication and characterization of InGaAs-on-insulator lateral N+/n/N+ structures</a><span class="a">L. Czornomaz, V. Djara, <b>V. Deshpande</b>, D. Caimi, L. Pirro, S. Cristoloveanu, J. Fompeyrine</span><span class="r"><i>Joint International EUROSOI Workshop and International Conference on Ultimate Integration on Silicon (EUROSOI-ULIS)</i>, 214–217, 2016. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ulis.2016.7440069">First RF characterization of InGaAs replacement metal gate (RMG) nFETs on SiGe-OI FinFETs fabricated by 3D monolithic integration</a><span class="a"><b>V. Deshpande</b>, V. Djara, E. O&#x27;Connor, D. Caimi, M. Sousa, L. Czornomaz, J. Fompeyrine, P. Hashemi, K. Balakrishnan</span><span class="r"><i>Joint International EUROSOI Workshop and International Conference on Ultimate Integration on Silicon (EUROSOI-ULIS)</i>, 127–130, 2016. <span class="at">at IBM Research Zurich</span></span></li>
+</ol></section>
+<section class="year"><h3>2015</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/iedm.2015.7409658">Advanced 3D Monolithic hybrid CMOS with Sub-50 nm gate inverters featuring replacement metal gate (RMG)-InGaAs nFETs on SiGe-OI Fin pFETs</a><span class="a"><b>V. Deshpande</b>, V. Djara, E. O&#x27;Connor, P. Hashemi, K. Balakrishnan, M. Sousa, D. Caimi, A. Olziersky, L. Czornomaz, J. Fompeyrine</span><span class="r"><i>IEEE International Electron Devices Meeting (IEDM)</i>, 8.8.1–8.8.4, 2015. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1149/06910.0131ecst">(Invited) Material and Device Integration for Hybrid III-V/SiGe CMOS Technology</a><span class="a"><b>Veeresh Vidyadhar Deshpande</b>, Vladimir Djara, Daniele Caimi, Eamon O&#x27;Connor, Marilyne Sousa, Lukas Czornomaz, Jean Fompeyrine</span><span class="r"><i>ECS Transactions</i> 69 (10), 131–142, 2015. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.sse.2015.08.018">Tri-gate InGaAs-OI junctionless FETs with PE-ALD Al2O3 gate dielectric and H2/Ar anneal</a><span class="a">Vladimir Djara, Lukas Czornomaz, <b>Veeresh Vidyadhar Deshpande</b>, Nicolas Daix, Emanuele Uccelli, Daniele Caimi, Marilyne Sousa, Jean Fompeyrine</span><span class="r"><i>Solid-State Electronics</i> 115, 103–108, 2015. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/vlsit.2015.7223666">Confined Epitaxial Lateral Overgrowth (CELO): A novel concept for scalable integration of CMOS-compatible InGaAs-on-insulator MOSFETs on large-area Si substrates</a><span class="a">L. Czornomaz, E. Uccelli, M. Sousa, <b>V. Deshpande</b>, V. Djara, D. Caimi, M. D. Rossell, R. Erni, J. Fompeyrine</span><span class="r"><i>Symposium on VLSI Technology (VLSI Technology)</i>, T172–T173, 2015. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/vlsit.2015.7223668">An InGaAs on Si platform for CMOS with 200 mm InGaAs-OI substrate, gate-first, replacement gate planar and FinFETs down to 120 nm contact pitch</a><span class="a">V. Djara, <b>V. Deshpande</b>, E. Uccelli, N. Daix, … (20 authors)</span><span class="r"><i>Symposium on VLSI Technology (VLSI Technology)</i>, T176–T177, 2015. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.mee.2015.04.102">Low Dit HfO2/Al2O3/In0.53Ga0.47As gate stack achieved with plasma-enhanced atomic layer deposition</a><span class="a">Vladimir Djara, Marilyne Sousa, Nikola Đorđević, Lukas Czornomaz, <b>Veeresh Vidyadhar Deshpande</b>, Chiara Marchiori, Emanuele Uccelli, Daniele Caimi, Christophe Rossel, Jean Fompeyrine</span><span class="r"><i>Microelectronic Engineering</i> 147, 231–234, 2015. <span class="at">at IBM Research Zurich</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ulis.2015.7063782">Tri-gate In<sub>0.53</sub>Ga<sub>0.47</sub>As-on-insulator junctionless field effect transistors</a><span class="a">V. Djara, L. Czornomaz, N. Daix, D. Caimi, <b>V. Deshpande</b>, E. Uccelli, M. Sousa, C. Marchiori, J. Fompeyrine</span><span class="r"><i>Joint International EUROSOI Workshop and International Conference on Ultimate Integration on Silicon</i>, 97–100, 2015. <span class="at">at IBM Research Zurich</span></span></li>
+</ol></section>
+<section class="year"><h3>2014</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/snw.2014.7348548">FDSOI to nanowires and single electron transistors</a><span class="a">M. Vinet, S. Barraud, X. Jehl, R. Lavieville, …, <b>V. Deshpande</b>, … (17 authors)</span><span class="r"><i>Silicon Nanoelectronics Workshop (SNW)</i>, 1–2, 2014. <span class="at">at CEA-Leti</span></span></li>
+</ol></section>
+<section class="year"><h3>2013</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/iedm.2013.6724697">FDSOI nanowires: An opportunity for hybrid circuit with field effect and single electron transistors</a><span class="a">M. Vinet, <b>V. Deshpande</b>, X. Jehl, R. Wacquez, … (18 authors)</span><span class="r"><i>IEEE International Electron Devices Meeting</i>, 26.4.1–26.4.4, 2013. <span class="at">at CEA-Leti</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.sse.2013.02.015">Scaling of Trigate nanowire (NW) MOSFETs to sub-7nm width: 300K transition to Single Electron Transistor</a><span class="a"><b>V. Deshpande</b>, S. Barraud, X. Jehl, R. Wacquez, … (16 authors)</span><span class="r"><i>Solid-State Electronics</i> 84, 179–184, 2013. <span class="at">at CEA-Leti</span></span></li>
+</ol></section>
+<section class="year"><h3>2012</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/iedm.2012.6479007">300 K operating full-CMOS integrated Single Electron Transistor (SET)-FET circuits</a><span class="a"><b>V. Deshpande</b>, R. Wacquez, M. Vinet, X. Jehl, … (16 authors)</span><span class="r"><i>International Electron Devices Meeting</i>, 8.7.1–8.7.4, 2012. <span class="at">at CEA-Leti</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.70675/55c6b692z61b3z4a88za049z1191e79c2479">Intégration de transistor mono-électronique et transistor à atome unique sur CMOS (PhD thesis)</a><span class="a"><b>Veeresh Deshpande</b></span><span class="r"><i>theses.fr (ABES)</i>, 2012. <span class="at">at CEA-Leti</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/essderc.2012.6343348">Scaling of Trigate nanowire (NW) MOSFETs Down to 5 nm Width: 300 K transition to Single Electron Transistor, challenges and opportunities</a><span class="a"><b>Veeresh Vidyadhar Deshpande</b>, Sylvain Barraud, Xavier Jehl, Romain Wacquez, … (16 authors)</span><span class="r"><i>European Solid-State Device Research Conference</i>, 121–124, 2012. <span class="at">at CEA-Leti</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/ulis.2012.6193374">Realization of both a single electron transistor and a field effect transistor with an underlapped FDSOI MOSFET geometry</a><span class="a">Benoit Roche, Benoit Voisin, Xavier Jehl, Marc Sanquer, Romain Wacquez, Maud Vinet, <b>Veeresh Deshpande</b>, Bernard Previtali</span><span class="r"><i>13th International Conference on Ultimate Integration on Silicon (ULIS)</i>, 129–132, 2012. <span class="at">at CEA-Leti</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1063/1.3678042">A tunable, dual mode field-effect or single electron transistor</a><span class="a">B. Roche, B. Voisin, X. Jehl, R. Wacquez, M. Sanquer, M. Vinet, <b>V. Deshpande</b>, B. Previtali</span><span class="r"><i>Applied Physics Letters</i> 100 (3), 032107, 2012. <span class="at">at CEA-Leti</span></span></li>
+</ol></section>
+<section class="year"><h3>2011</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/soi.2011.6081795">Novel analysis of impact of single dopants on sub-15nm channel length FDSOI NMOSFETs utilizing cryogenic measurements</a><span class="a"><b>V. Deshpande</b>, R. Wacquez, M. Vinet, X. Jehl, … (15 authors)</span><span class="r"><i>International SOI Conference</i>, 1–2, 2011. <span class="at">at CEA-Leti</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1016/j.procs.2011.09.016">Mass Production of Silicon MOS-SETs: Can We Live with Nano-Devices’ Variability?</a><span class="a">X. Jehl, B. Roche, M. Sanquer, B. Voisin, …, <b>V. Deshpande</b>, … (18 authors)</span><span class="r"><i>Procedia Computer Science</i> 7, 266–268, 2011. <span class="at">at CEA-Leti</span></span></li>
+</ol></section>
+<section class="year"><h3>2010</h3>
+<ol>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/vlsit.2010.5556224">Single dopant impact on electrical characteristics of SOI NMOSFETs with effective length down to 10nm</a><span class="a">R. Wacquez, M. Vinet, M. Pierre, B. Roche, …, <b>V. Deshpande</b>, … (17 authors)</span><span class="r"><i>Symposium on VLSI Technology</i>, 193–194, 2010. <span class="at">at CEA-Leti</span></span></li>
+<li data-at="earlier"><a class="t" href="https://doi.org/10.1109/snw.2010.5562598">Dielectric confinement and fluctuations of the local density of state in the source and drain of an ultra scaled SOI NMOS transistor</a><span class="a">M. Pierre, B. Roche, X. Jehl, M. Sanquer, R. Wacquez, M. Vinet, O. Cueto, B. Previtali, <b>V. Deshpande</b></span><span class="r"><i>Silicon Nanoelectronics Workshop</i>, 1–2, 2010. <span class="at">at CEA-Leti</span></span></li>
+</ol></section>
+<!-- PUBS END -->
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="cols">
+    <div class="panel"><h3>Prof. Veeresh Deshpande</h3>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:veeresh@iitb.ac.in">veeresh@iitb.ac.in</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+912225767418">+91 22 2576 7418</a></dd>
+        <dt>Office</dt><dd>Room 15, Mezzanine Floor, EE Annex Building, IIT Bombay, Powai, Mumbai 400076, India</dd>
+        <dt>Links</dt><dd><a href="https://www.ee.iitb.ac.in/people/faculty/veeresh-deshpande/">EE department page</a>, <a href="https://scholar.google.com/citations?user=HZabJYoAAAAJ&amp;hl=en">Google Scholar</a>, <a href="https://orcid.org/0000-0002-0349-4857">ORCID</a></dd>
+      </dl></div>
+    <div class="panel"><h3>Joining the group</h3>
+      <p>PhD and MTech admissions go through the department. See <a href="https://www.ee.iitb.ac.in/programs/phd/">PhD</a> and <a href="https://www.ee.iitb.ac.in/programs/mtech/">MTech</a>.</p>
+      <h3>Teaching</h3>
+      <p style="margin:0">EE 672 Microelectronics Laboratory, EE 746 Neuromorphic Engineering, EE 669 VLSI Technology, EE 344 Electronic Design Laboratory</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>DESH Group, Department of Electrical Engineering, IIT Bombay.</p>
+  <p>Figures belong to their authors and publishers, as credited under each one. Figures marked CC BY are used under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence and may be cropped and resized. The CC BY-NC-ND figure is used under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>.</p>
+</div></footer>
+</body>
+</html>
