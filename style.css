@@ -105,7 +105,7 @@ footer a{color:inherit}footer p{margin:0 0 6px;max-width:900px}summary{cursor:po
 @media (max-width:860px){.track,.cols{grid-template-columns:1fr}.track{padding:18px 16px}}
 @media (max-width:639px){
   .wrap{padding:0 12px}
-  .bar .wrap{gap:10px}.bar nav{gap:10px;font-size:13px}.brand{font-size:14px}
+  .brand{display:none}.bar nav{margin:0;flex:1;justify-content:space-between;gap:8px;font-size:14px}
   h1{font-size:17px}.intro p{font-size:14px;line-height:1.4}
   .tiles{grid-template-columns:1fr;gap:8px}
   .tile{flex-direction:row;align-items:stretch}
