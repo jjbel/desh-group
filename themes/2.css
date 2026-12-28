@@ -1,0 +1,7 @@
+/* 2. Serif, maroon */
+:root{--ink:#1c1a1a;--mute:#5c5656;--line:#d8d2d2;--accent:#8a1c2b;--bar-line:3px double #8a1c2b;--foot:#f6f3f3;--ph:#efe9e9;
+  --font:Georgia,"Noto Serif",Cambria,serif}
+.brand{color:#8a1c2b}
+.track,.panel,.person,.pi{border-width:1px 0 0}
+.track,.panel,.pi{padding-left:0;padding-right:0}.person{padding-left:0}
+.tile{border-width:1px 0 0}.tile .pic{padding-left:0;padding-right:0}.tile figcaption{padding-left:0}

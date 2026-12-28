@@ -1,13 +1,15 @@
 # DESH group website
 
-Site of the Devices and System Hetero-integration group, IIT Bombay. Plain HTML, CSS and JavaScript, with no build step.
+Plain HTML, CSS and JavaScript.
 
-- `index.html`: all the text, including people and research tracks
-- `data/publications.json`: the paper list. Add new papers at the top, then run `python tools/build_publications.py` to update `index.html`. `at` is where Prof. Deshpande was: `iitb`, `hzb`, `imec`, `ibm` or `cea`.
-- `FIGURES.md`: source and licence of every image. Update it with each new image.
+- `index.html`: the text
+- `data/people.json`: members. Photos are square WebP files in `assets/people/`; without one the card shows initials.
+- `data/publications.json`: papers, newest first. `at` is where Prof. Deshpande was: `iitb`, `hzb`, `imec`, `ibm` or `cea`.
+- `FIGURES.md`: source and licence of every image
+- `themes/`: five designs to choose from. Open the site with `?theme=1` to `?theme=5`.
 
-Preview: `python -m http.server`, then open <http://localhost:8000>.
+After editing a file in `data/`, run `python tools/build.py`.
 
-To publish with GitHub Pages, serve branch `main` from the root folder.
+Preview with `python -m http.server`, then open <http://localhost:8000>.
 
-The paper list was built on 2026-12-28 from Google Scholar, OpenAlex and Crossref. It leaves out patents, journal cover pages, datasets, conference abstracts without a DOI, and Scholar entries that could not be confirmed.
+GitHub Pages serves branch `main` from the root folder.

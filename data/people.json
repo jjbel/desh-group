@@ -1,0 +1,30 @@
+{
+"current": [
+ {"name": "Aakash Deshpande", "role": "PhD student", "work": "ITO transistor fabrication and characterization for eDRAM and in-memory computing", "scholar": "1R7R1QgAAAAJ", "linkedin": "aakash-deshpande-439274148", "photo": "aakash-deshpande"},
+ {"name": "Amit Kumar", "role": "PhD student", "work": "Digital IC design for in-memory computing chiplets", "linkedin": "amit-kumar-rtl", "photo": "amit-kumar"},
+ {"name": "Chinmay Dhole", "role": "PhD student", "work": "Reliability of 2 nm logic under real workloads", "linkedin": "chinmay-dhole", "photo": "chinmay-dhole"},
+ {"name": "Harshitha Gangu", "role": "PhD student", "work": "IC design with emerging memories for in-memory and neuromorphic computing", "scholar": "893ftwIAAAAJ", "linkedin": "harshitha-gangu-655301199", "photo": "harshitha-gangu"},
+ {"name": "Nihal Raut", "role": "PhD student", "work": "HZO ferroelectric tunnel junctions and FeFETs", "scholar": "gLwiLQkAAAAJ", "linkedin": "nihal-raut-25440b162", "photo": "nihal-raut"},
+ {"name": "Karan Jaiswal", "role": "MTech student", "work": "2 nm compute-in-memory design", "scholar": "DenqyEEAAAAJ", "linkedin": "karanjsdg", "photo": "karan-jaiswal"},
+ {"name": "Sai Shubham", "role": "Student", "work": "IC design for in-memory computing with ITO embedded DRAM", "scholar": "0bA2RzcAAAAJ", "linkedin": "sai-shubham-real47", "photo": "sai-shubham"},
+ {"name": "Sandeep Kumar", "role": "Student", "work": "Embedded RRAM memory array design", "linkedin": "dr-sandeep-kumar-2208bbb4", "photo": "sandeep-kumar"},
+ {"name": "Abhineet Agarwal", "linkedin": "abhineet-agarwal", "photo": "abhineet-agarwal"},
+ {"name": "Aryamman Bhatia", "linkedin": "aryamman-bhatia-2818b1280", "photo": "aryamman-bhatia"},
+ {"name": "Gunjan Yadav"},
+ {"name": "Jai Bellare", "linkedin": "jai-bellare", "photo": "jai-bellare"},
+ {"name": "Jayesh Jadhav", "role": "Junior Research Fellow", "work": "Indium bumps for flip-chip 3D integration", "linkedin": "jayeshjadhaviitbphysics", "photo": "jayesh-jadhav"},
+ {"name": "Matangi Sricharan", "linkedin": "msc271"},
+ {"name": "Priyanshu Chaurasiya", "linkedin": "priyanshu-chaurasia-52b935273"},
+ {"name": "Puneet Mani Tripathi", "linkedin": "puneet-tripathi-593a91108"},
+ {"name": "Shaivi Dewangan", "role": "PhD student", "work": "RRAM", "scholar": "WWc8T6IAAAAJ", "linkedin": "shaivi-dewangan", "photo": "shaivi-dewangan"},
+ {"name": "Trisharan Laxman Prachand", "linkedin": "trisharan-prachand-a74721152"}
+],
+"past": [
+ {"name": "Md. Hanif Ali", "role": "PhD, 2026", "work": "HZO ferroelectric capacitors", "now": "SanDisk", "scholar": "rPURZVoAAAAJ", "linkedin": "md-hanif-ali-2748b51a5", "photo": "hanif-ali"},
+ {"name": "Dinesh Rotake", "now": "SASTRA University", "scholar": "RgYEuusAAAAJ", "linkedin": "dr-dinesh-rotake-70a790121", "photo": "dinesh-rotake"},
+ {"name": "Ranie S. Jeyakumar", "role": "Dual Degree", "work": "TCAD and compact models of ITO transistors", "now": "PhD at Georgia Tech", "scholar": "vThnyO8AAAAJ", "linkedin": "ranie-jeyakumar-24985020b", "photo": "ranie-jeyakumar"},
+ {"name": "Gunanjan Reddy", "role": "MTech", "work": "DTCO for 18A and 2 nm GAA", "now": "SiFive", "linkedin": "gunanjan-reddy-k", "photo": "gunanjan-reddy"},
+ {"name": "Shahrukh Uddin", "role": "MTech", "work": "Digital design for communication between on-chip memory and cores", "now": "SiFive", "linkedin": "shahrukh-uddin-462ba124a", "photo": "shahrukh-uddin"},
+ {"name": "Vatika Jhanjee", "role": "MTech", "work": "Sense amplifiers and arrays for ferroelectric memory", "linkedin": "vatika-j", "photo": "vatika-jhanjee"}
+]
+}

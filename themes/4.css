@@ -1,0 +1,4 @@
+/* 4. Green, rounded, Figtree */
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ink:#17231c;--mute:#51615a;--line:#d3e0d8;--bg:#f2f7f3;--accent:#17693f;--bar:#17593a;--bar-ink:#fff;--bar-line:0;--foot:#17593a;--foot-ink:#dcebe2;--radius:12px;--ph:#dfeee5;--font:Figtree,system-ui,sans-serif}
+.person img,.ph,.pi img{border-radius:50%}

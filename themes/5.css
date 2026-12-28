@@ -1,0 +1,5 @@
+/* 5. Indigo, Archivo, pale header */
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ink:#1b1c33;--mute:#575a78;--line:#cfd2ea;--accent:#3a3db0;--bar:#e9eafa;--bar-ink:#1b1c33;--bar-line:0;--foot:#e9eafa;--foot-ink:#3d4066;--radius:3px;--ph:#e9eafa;--font:Archivo,system-ui,sans-serif}
+h1,h2,.brand{color:#3a3db0}
+.track,.pi{border:0;border-left:4px solid #3a3db0;background:#f7f7fd}
